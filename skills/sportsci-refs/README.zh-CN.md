@@ -22,7 +22,7 @@
 ## 快速开始
 
 ```bash
-git clone https://github.com/gaibin/sportsci-workflow.git
+git clone https://github.com/FL-Bin/sportsci-workflow.git
 cd sportsci-workflow/skills/sportsci-refs
 pip install -e .
 
@@ -64,7 +64,7 @@ sportsci-refs compare 论文_Zotero.docx v3.docx          # 只有 word/document
 `SKILL.md` 给出流水线、铁律和检查项：
 
 ```bash
-git clone https://github.com/gaibin/sportsci-workflow.git
+git clone https://github.com/FL-Bin/sportsci-workflow.git
 cp -r sportsci-workflow/skills/sportsci-refs ~/.claude/skills/
 pip install -e ~/.claude/skills/sportsci-refs
 ```

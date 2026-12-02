@@ -26,7 +26,7 @@
 ## 安装
 
 ```bash
-git clone https://github.com/gaibin/sportsci-workflow.git
+git clone https://github.com/FL-Bin/sportsci-workflow.git
 cd sportsci-workflow
 python install.py                # 以可编辑方式安装三个 Python 包，并把四个技能复制到 ~/.claude/skills
 python install.py --dry-run      # 只显示会做什么

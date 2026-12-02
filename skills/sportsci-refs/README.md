@@ -23,7 +23,7 @@ move a citation, or fix the numbering — and one careless "select the paragraph
 ## Quick start
 
 ```bash
-git clone https://github.com/gaibin/sportsci-workflow.git
+git clone https://github.com/FL-Bin/sportsci-workflow.git
 cd sportsci-workflow/skills/sportsci-refs
 pip install -e .
 
@@ -76,7 +76,7 @@ Full playbook (Chinese, with Word COM checks and framed-template notes): [`refer
 `SKILL.md` gives an agent the pipeline, the iron rules and the checks. Clone into your skills folder:
 
 ```bash
-git clone https://github.com/gaibin/sportsci-workflow.git
+git clone https://github.com/FL-Bin/sportsci-workflow.git
 cp -r sportsci-workflow/skills/sportsci-refs ~/.claude/skills/
 pip install -e ~/.claude/skills/sportsci-refs
 ```

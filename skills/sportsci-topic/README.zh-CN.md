@@ -22,7 +22,7 @@
 ## 快速开始
 
 ```bash
-git clone https://github.com/gaibin/sportsci-workflow.git
+git clone https://github.com/FL-Bin/sportsci-workflow.git
 cd sportsci-workflow/skills/sportsci-topic
 pip install -e .
 
@@ -98,7 +98,7 @@ r.assessment["overall"], r.evidence.direct_recent, r.plan.mdes_at_accessible
 `SKILL.md` 把工作分开：智能体负责整理中英文检索词、提出变体并解读卡片；计数和计算都交给代码。
 
 ```bash
-git clone https://github.com/gaibin/sportsci-workflow.git
+git clone https://github.com/FL-Bin/sportsci-workflow.git
 cp -r sportsci-workflow/skills/sportsci-topic ~/.claude/skills/
 pip install -e ~/.claude/skills/sportsci-topic
 ```

@@ -21,7 +21,7 @@ A gap is only ever stated about *your record set*, with the counts it rests on.
 ## Quick start
 
 ```bash
-git clone https://github.com/gaibin/sportsci-workflow.git
+git clone https://github.com/FL-Bin/sportsci-workflow.git
 cd sportsci-workflow/skills/sportsci-topic
 pip install -e .
 
@@ -97,7 +97,7 @@ Every threshold and rule: [`reference/METHOD.md`](reference/METHOD.md). Every br
 `SKILL.md` splits the work: the agent builds the bilingual search vocabulary, proposes variants and explains the card; the code counts and calculates.
 
 ```bash
-git clone https://github.com/gaibin/sportsci-workflow.git
+git clone https://github.com/FL-Bin/sportsci-workflow.git
 cp -r sportsci-workflow/skills/sportsci-topic ~/.claude/skills/
 pip install -e ~/.claude/skills/sportsci-topic
 ```

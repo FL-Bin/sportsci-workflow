@@ -26,7 +26,7 @@ Four small skills that each do one job, hand files to the next, and can also be 
 ## Install
 
 ```bash
-git clone https://github.com/gaibin/sportsci-workflow.git
+git clone https://github.com/FL-Bin/sportsci-workflow.git
 cd sportsci-workflow
 python install.py                # pip install -e the three Python packages and copy all four skills to ~/.claude/skills
 python install.py --dry-run      # show what it would do

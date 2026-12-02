@@ -19,7 +19,7 @@ design file and your data, in Chinese or English.**
 ## Quick start
 
 ```bash
-git clone https://github.com/gaibin/sportsci-workflow.git
+git clone https://github.com/FL-Bin/sportsci-workflow.git
 cd sportsci-workflow/skills/sportsci-figures
 pip install -e .
 
@@ -89,7 +89,7 @@ The repository is also a [Claude Code skill](https://docs.claude.com/en/docs/cla
 the house rules, and a self-check list. Clone it into your skills folder:
 
 ```bash
-git clone https://github.com/gaibin/sportsci-workflow.git
+git clone https://github.com/FL-Bin/sportsci-workflow.git
 cp -r sportsci-workflow/skills/sportsci-figures ~/.claude/skills/
 pip install -e ~/.claude/skills/sportsci-figures
 ```
